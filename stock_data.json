@@ -1,0 +1,25 @@
+[
+    {
+        "type": "regular",
+        "item_code": "JS888",
+        "name": "Good",
+        "category": "Pants",
+        "size": "M",
+        "stock": 22,
+        "cost_price": 22000.0,
+        "margin_percent": 10.0,
+        "days_in_stock": 200
+    },
+    {
+        "type": "seasonal",
+        "item_code": "SO8267",
+        "name": "Raincoat",
+        "category": "Shit",
+        "size": "L",
+        "stock": 12,
+        "cost_price": 356000.0,
+        "margin_percent": 10.0,
+        "days_in_stock": 120,
+        "season": "Rainy"
+    }
+]
