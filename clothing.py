@@ -1,10 +1,7 @@
-
-
 VALID_SIZES = ("S", "M", "L", "XL", "XXL")
 
 
 class ClothingItem:
-    """Represent a regular adult clothing item."""
 
     def __init__(self, item_code, name, category, size, stock, cost_price,
                  margin_percent, days_in_stock):
