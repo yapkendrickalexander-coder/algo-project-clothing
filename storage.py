@@ -1,4 +1,3 @@
-"""JSON file storage and exception handling."""
 
 import json
 from pathlib import Path
@@ -9,7 +8,6 @@ DEFAULT_FILE = Path(__file__).parent / "stock_data.json"
 
 
 def save_inventory(items, file_path=DEFAULT_FILE):
-    """Save clothing items to a JSON file."""
     path = Path(file_path)
     data = [item.to_dict() for item in items]
     try:
@@ -21,7 +19,6 @@ def save_inventory(items, file_path=DEFAULT_FILE):
 
 
 def load_inventory(file_path=DEFAULT_FILE):
-    """Load clothing items from JSON, or start empty if the file is missing."""
     path = Path(file_path)
     try:
         raw_data = json.loads(path.read_text(encoding="utf-8"))
